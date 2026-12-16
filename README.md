@@ -17,7 +17,7 @@ age statistics, milestone birthdays and a birthday rarity score.
 
 ## In this repository
 
-- [`index.html`](index.html) — the GitHub Pages mini-site for this project
+- [GitHub Pages mini-site](https://tb455.github.io/borntoday-famous-birthdays/) — live from [`index.html`](index.html)
 - [`data/famous-birthdays-sample.csv`](data/famous-birthdays-sample.csv) — a tiny sample dataset
 - [`docs/how-to-find-your-birthday-twins.md`](docs/how-to-find-your-birthday-twins.md) — a short guide
 
