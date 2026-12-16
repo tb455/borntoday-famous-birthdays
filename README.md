@@ -30,3 +30,9 @@ age statistics, milestone birthdays and a birthday rarity score.
 - [Born Today — famous birthdays finder](https://borntoday.site/)
 
 Free to use, no sign-up needed. Data is built from Wikipedia and Wikidata.
+- [Famous birthday twins on Sway (Microsoft)](https://sway.cloud.microsoft/WuSESAMLPHPCGUOm?ref=Link)
+- [Medium: Who Shares Your Birthday?](https://medium.com/@timbauer455/who-shares-your-birthday-i-built-a-site-with-177-413-famous-birthdays-47903effeca9)
+- [Notion birthday twins guide](https://righteous-tire-dba.notion.site/Who-Shares-Your-Birthday-Famous-Birthday-Twins-Guide-438583a474588031a643fb7668ea4027)
+- [Pinterest famous birthdays boards](https://www.pinterest.com/borntodaytwins/)
+- [Scribd birthday twins guide PDF](https://www.scribd.com/document/1108027876/Who-Shares-Your-Birthday-Famous-Birthday-Twins-Guide)
+- [Archive.org birthday twins guide](https://archive.org/details/who-shares-your-birthday-famous-birthday-twins)
