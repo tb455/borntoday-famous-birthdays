@@ -35,3 +35,7 @@ Free to use, no sign-up needed. Data is built from Wikipedia and Wikidata.
 - [Notion birthday twins guide](https://righteous-tire-dba.notion.site/Who-Shares-Your-Birthday-Famous-Birthday-Twins-Guide-438583a474588031a643fb7668ea4027)
 - [Pinterest famous birthdays boards](https://www.pinterest.com/borntodaytwins/)
 - [Scribd birthday twins guide PDF](https://www.scribd.com/document/1108027876/Who-Shares-Your-Birthday-Famous-Birthday-Twins-Guide)
+
+## Famous birthdays by date — who shares your birthday?
+
+Looking for famous people born on your birthday? Born Today is a free famous birthdays finder covering celebrity birthdays for every date of the year. Search famous birthdays by date or by month, find your famous birthday twins, and explore born on this day lists for today, tomorrow or any special date. Each date page shows highlights first, then the full list of famous people born on that day, with category and country filters, zodiac sign and birthstone for the birthday, age statistics and milestone birthdays. Whether you want celebrity birthdays today, famous birthdays in December, or who was born on January 1, start at [Born Today](https://borntoday.site/) and pick your date.
