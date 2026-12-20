@@ -35,4 +35,3 @@ Free to use, no sign-up needed. Data is built from Wikipedia and Wikidata.
 - [Notion birthday twins guide](https://righteous-tire-dba.notion.site/Who-Shares-Your-Birthday-Famous-Birthday-Twins-Guide-438583a474588031a643fb7668ea4027)
 - [Pinterest famous birthdays boards](https://www.pinterest.com/borntodaytwins/)
 - [Scribd birthday twins guide PDF](https://www.scribd.com/document/1108027876/Who-Shares-Your-Birthday-Famous-Birthday-Twins-Guide)
-- [Archive.org birthday twins guide](https://archive.org/details/who-shares-your-birthday-famous-birthday-twins)
